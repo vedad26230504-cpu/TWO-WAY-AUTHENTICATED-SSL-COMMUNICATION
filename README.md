@@ -63,14 +63,3 @@ The project demonstrates how **Public Key Infrastructure (PKI)** and **TLS hands
 - Secure client-server applications
 
 ---
-
-## Why this project
-
-This project demonstrates practical understanding of:
-
-- Network security
-- TLS / SSL internals
-- Certificate-based authentication
-- Secure system design
-
-These concepts are important for **Cybersecurity / SOC / Security Analyst roles**.
